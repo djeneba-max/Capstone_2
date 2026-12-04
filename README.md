@@ -25,4 +25,4 @@ This project compares sales performance between the Colorado and New Jersey terr
 
 ## Project Presentation
 
-[Watch the recorded video of the analysis](PASTE_VIDEO_LINK_HERE)
+[Watch the recorded video of the analysis](https://drive.google.com/file/d/1rhQmOAzn8uu7bUTG9IWJNCc7Ljf_M4AD/view?usp=drive_link)
